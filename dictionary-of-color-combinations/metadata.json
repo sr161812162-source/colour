@@ -1,0 +1,6 @@
+{
+  "name": "Dictionary of Color Combinations",
+  "description": "Search any color to discover similar archival pigments and all 348 official Sanzo Wada color combinations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
